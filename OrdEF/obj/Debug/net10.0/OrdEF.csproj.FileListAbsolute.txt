@@ -1,0 +1,15 @@
+/Users/Angel/Ord/OrdEF/bin/Debug/net10.0/OrdEF.deps.json
+/Users/Angel/Ord/OrdEF/bin/Debug/net10.0/OrdEF.runtimeconfig.json
+/Users/Angel/Ord/OrdEF/bin/Debug/net10.0/OrdEF.dll
+/Users/Angel/Ord/OrdEF/bin/Debug/net10.0/OrdEF.pdb
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.csproj.AssemblyReference.cache
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.AssemblyInfoInputs.cache
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.AssemblyInfo.cs
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.csproj.CoreCompileInputs.cache
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.sourcelink.json
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.dll
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/refint/OrdEF.dll
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.pdb
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/OrdEF.genruntimeconfig.cache
+/Users/Angel/Ord/OrdEF/obj/Debug/net10.0/ref/OrdEF.dll
